@@ -1,0 +1,41 @@
+.course-study-page {
+  padding: 50px 0;
+  background-color: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.course-study-page h2 {
+  font-size: 24px;
+  color: #8a4baf;
+  text-align: center;
+}
+
+.course-study-page h4 {
+  font-size: 21px;
+  color: #8a4baf;
+  text-align: center;
+}
+
+.course-study-page h5 {
+  font-size: 20px;
+  color: #8a4baf;
+  text-align: center;
+}
+
+.course-study-page a {
+  text-decoration: none;
+  background-color: white;
+  padding: 5px 10px;
+  border: 1px solid black;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.course-study-page a:hover {
+  background-color: #8a4baf;
+  color: white;
+  border-color: #8a4baf;
+}
